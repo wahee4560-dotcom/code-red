@@ -1,0 +1,5 @@
+name: CAMPUS 360
+nav:
+  - Setup: index.md
+  - Test plan: testplan.md
+  - Code: code.md

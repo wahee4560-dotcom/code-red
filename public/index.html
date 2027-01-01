@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAMPUS 360</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>CAMPUS<b>360</b></h1><span class="account"><span id="who"></span><button id="logout" hidden>Log out</button></span></header>
+<p id="msg" role="status"></p>
+<div id="landing" class="hero">
+  <div class="intro">
+    <p class="eyebrow">Report · Find · Book · Learn</p>
+    <h2>Campus life<br>that <em>just works</em></h2>
+    <p>One place to report problems, recover lost items, book study space and get help with your subjects.</p>
+  </div>
+  <form id="login">
+    <h3>Get started</h3>
+    <input name="name" aria-label="Name" placeholder="Your name" required>
+    <input name="password" type="password" aria-label="Password" placeholder="Password (6+ characters)" required>
+    <button value="login">Log in</button><button value="register" class="ghost">Create account</button>
+  </form>
+</div>
+<main id="app" hidden><nav id="tabs"></nav><div id="page"></div></main>
+<script src="app.js"></script>
+</body></html>
